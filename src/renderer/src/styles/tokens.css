@@ -1,0 +1,186 @@
+/* ==========================================================================
+   MOVEXA for Windows — design tokens
+   Android MOVEXA palette/radii/type (app_theme.dart) + Denshi PC sizing.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../../assets/fonts/Inter.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Sans';
+  src: url('../../assets/fonts/NotoSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Nunito';
+  src: url('../../assets/fonts/Nunito-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* ---- Android MOVEXA core palette ------------------------------------- */
+  --bg: #000000;
+  --surface: #101013;
+  --surface-amoled: #08080a;
+  --surface-2: #1a1a1f;
+  --surface-3: #232329;
+  --card: #0f0f11;
+  --card-2: #141417;
+  --hairline: rgba(255, 255, 255, 0.09);
+  --hairline-strong: rgba(255, 255, 255, 0.14);
+  --hairline-soft: rgba(255, 255, 255, 0.06);
+
+  --text: #ffffff;
+  --text-2: #c7c7c7;
+  --text-3: #8a8a93;
+  --text-4: #5c5c66;
+
+  /* Accent defaults (Violet). Overridden by [data-accent='…'] below. */
+  --accent: #9b6dff;
+  --accent-rgb: 155, 109, 255;
+  --accent-soft: #a59bff;
+  --on-accent: #ffffff;
+  --accent-ink: #0b0716;
+
+  --rating: #ffc24b;
+  --danger: #ff4d57;
+  --success: #32d583;
+  --warning: #ffb020;
+  --info: #4d8dff;
+  --brand-slash: #e23a45;
+  --dock-inactive: #9a9a9a;
+  --quick-tile-tint: #24143f;
+
+  /* ---- Liquid glass ----------------------------------------------------- */
+  --glass: rgba(16, 16, 19, 0.5);
+  --glass-strong: rgba(16, 16, 19, 0.74);
+  --glass-dock: rgba(16, 16, 19, 0.34);
+  --glass-border: rgba(255, 255, 255, 0.13);
+  --glass-border-strong: rgba(255, 255, 255, 0.17);
+  --glass-highlight: rgba(255, 255, 255, 0.16);
+  --glass-shadow: rgba(0, 0, 0, 0.5);
+  --glass-blur: 14px;
+  --scrim: rgba(0, 0, 0, 0.62);
+
+  /* ---- Radii (Android AppRadius) --------------------------------------- */
+  --r-xs: 6px;
+  --r-badge: 8px;
+  --r-sm: 10px;
+  --r-md: 12px;
+  --r-card: 14px;
+  --r-lg: 18px;
+  --r-sheet: 24px;
+  --r-pill: 999px;
+
+  /* ---- Type ------------------------------------------------------------- */
+  --font: 'Inter', 'Noto Sans', 'Nunito', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Inter', 'Noto Sans', 'Segoe UI', sans-serif;
+
+  /* ---- Denshi-derived PC sizing ---------------------------------------- */
+  --page-pad: clamp(20px, 3.4vw, 56px);
+  --page-max: 1760px;
+  --topbar-top: 44px;
+  --win-strip: 34px;
+  --poster-w: clamp(172px, 14.6vw, 226px);
+  --poster-gap: clamp(14px, 1.3vw, 22px);
+  --poster-radius: 12px;
+  --rail-title: clamp(19px, 1.55vw, 26px);
+  --hero-min: 560px;
+  --hero-vh: 86vh;
+  --hero-max: 900px;
+  --hero-title: clamp(40px, 4.7vw, 82px);
+  --continue-min: 400px;
+  --card-border: rgba(255, 255, 255, 0.085);
+  --card-border-hover: rgba(255, 255, 255, 0.16);
+  --accent-glow: 0 0 0 1px rgba(var(--accent-rgb), 0.55), 0 14px 44px -18px rgba(var(--accent-rgb), 0.6);
+
+  /* ---- Shell geometry --------------------------------------------------- */
+  --dock-h: 62px;
+  --dock-bottom: 20px;
+  --dock-menu: 52px;
+  --shell-bottom-inset: 122px;
+
+  /* ---- Motion (Android durations/curves) -------------------------------- */
+  --fast: 160ms;
+  --normal: 240ms;
+  --slow: 380ms;
+  --drawer: 320ms;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ---- 24 Android accent presets ------------------------------------------ */
+[data-accent='coral'] { --accent: #ff4d57; --accent-rgb: 255, 77, 87; }
+[data-accent='blue'] { --accent: #4d8dff; --accent-rgb: 77, 141, 255; }
+[data-accent='violet'] { --accent: #9b6dff; --accent-rgb: 155, 109, 255; }
+[data-accent='emerald'] { --accent: #32d583; --accent-rgb: 50, 213, 131; }
+[data-accent='amber'] { --accent: #ffb020; --accent-rgb: 255, 176, 32; }
+[data-accent='rose'] { --accent: #ff5fa2; --accent-rgb: 255, 95, 162; }
+[data-accent='cyan'] { --accent: #3dd6d0; --accent-rgb: 61, 214, 208; }
+[data-accent='crimson'] { --accent: #f04438; --accent-rgb: 240, 68, 56; }
+[data-accent='ocean'] { --accent: #2e7dd1; --accent-rgb: 46, 125, 209; }
+[data-accent='teal'] { --accent: #14b8a6; --accent-rgb: 20, 184, 166; }
+[data-accent='mint'] { --accent: #5ee0a0; --accent-rgb: 94, 224, 160; }
+[data-accent='lime'] { --accent: #a3d93c; --accent-rgb: 163, 217, 60; }
+[data-accent='olive'] { --accent: #8a9a3b; --accent-rgb: 138, 154, 59; }
+[data-accent='sand'] { --accent: #d8b978; --accent-rgb: 216, 185, 120; }
+[data-accent='peach'] { --accent: #ff9a6b; --accent-rgb: 255, 154, 107; }
+[data-accent='orange'] { --accent: #ff7a1a; --accent-rgb: 255, 122, 26; }
+[data-accent='rust'] { --accent: #c25a34; --accent-rgb: 194, 90, 52; }
+[data-accent='magenta'] { --accent: #e04fc4; --accent-rgb: 224, 79, 196; }
+[data-accent='fuchsia'] { --accent: #b84dff; --accent-rgb: 184, 77, 255; }
+[data-accent='lavender'] { --accent: #b8a6ff; --accent-rgb: 184, 166, 255; }
+[data-accent='indigo'] { --accent: #5c6bff; --accent-rgb: 92, 107, 255; }
+[data-accent='steel'] { --accent: #7c8fa6; --accent-rgb: 124, 143, 166; }
+[data-accent='graphite'] { --accent: #9aa0a8; --accent-rgb: 154, 160, 168; }
+[data-accent='gold'] { --accent: #e8c45a; --accent-rgb: 232, 196, 90; }
+
+:root {
+  /* Denshi-softened accent for links/active labels; follows the preset. */
+  --accent-soft: color-mix(in srgb, var(--accent) 76%, #b7b1ff);
+  --accent-tint: rgba(var(--accent-rgb), 0.14);
+  --accent-tint-strong: rgba(var(--accent-rgb), 0.24);
+  --accent-border: rgba(var(--accent-rgb), 0.5);
+}
+
+/* ---- Poster density presets --------------------------------------------- */
+[data-poster-size='compact'] {
+  --poster-w: clamp(148px, 12.4vw, 190px);
+  --poster-gap: clamp(12px, 1.1vw, 18px);
+}
+[data-poster-size='large'] {
+  --poster-w: clamp(210px, 17.5vw, 268px);
+  --poster-gap: clamp(18px, 1.6vw, 26px);
+}
+
+/* ---- 8 Android poster gradient placeholders ------------------------------ */
+:root {
+  --pg-0: linear-gradient(160deg, #3b2467 0%, #1b1435 52%, #08060f 100%);
+  --pg-1: linear-gradient(160deg, #123a4a 0%, #0c2130 52%, #05080d 100%);
+  --pg-2: linear-gradient(160deg, #4a1a2c 0%, #24101b 52%, #0a0508 100%);
+  --pg-3: linear-gradient(160deg, #163d2f 0%, #0d241d 52%, #050a08 100%);
+  --pg-4: linear-gradient(160deg, #4a3417 0%, #281d0d 52%, #0a0704 100%);
+  --pg-5: linear-gradient(160deg, #23244f 0%, #15162f 52%, #06060c 100%);
+  --pg-6: linear-gradient(160deg, #4a1d3a 0%, #291023 52%, #0a0508 100%);
+  --pg-7: linear-gradient(160deg, #23303d 0%, #141d26 52%, #06080a 100%);
+}
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}

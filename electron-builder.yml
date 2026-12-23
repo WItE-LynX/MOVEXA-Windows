@@ -1,0 +1,55 @@
+appId: com.witelynx.movexa
+productName: MOVEXA
+copyright: Copyright © 2026 WItE-LynX
+
+directories:
+  output: dist
+  buildResources: build
+
+# Reuse the Electron binary already installed in node_modules (no extra download).
+electronDist: node_modules/electron/dist
+npmRebuild: false
+nodeGypRebuild: false
+buildDependenciesFromSource: false
+asar: true
+
+files:
+  - out/**/*
+  - package.json
+  - LICENSE
+  - build/icon.ico
+  - build/icon.png
+  - '!**/*.map'
+
+win:
+  icon: build/icon.ico
+  executableName: MOVEXA
+  requestedExecutionLevel: asInvoker
+  artifactName: ${productName}-${version}-win-${arch}.${ext}
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: MOVEXA
+  uninstallDisplayName: MOVEXA ${version}
+  deleteAppDataOnUninstall: false
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  artifactName: ${productName}-${version}-win-setup.${ext}
+
+portable:
+  artifactName: ${productName}-${version}-win-portable.${ext}
+
+publish: null

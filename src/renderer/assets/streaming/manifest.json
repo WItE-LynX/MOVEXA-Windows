@@ -1,0 +1,2277 @@
+{
+  "generatedBy": "tools/optimize_streaming_logos.py",
+  "source": "user_assets/streaming_logos (read-only, user-provided)",
+  "providerCount": 78,
+  "primaryFileCount": 78,
+  "lightVariantCount": 21,
+  "mappedProviderCount": 73,
+  "unmatchedFiles": [],
+  "unmatchedProviders": [
+    "jiohotstar",
+    "hulu",
+    "peacock",
+    "sonyliv",
+    "zee5"
+  ],
+  "aliases": {
+    "apple.png": "apple",
+    "disney.png": "disney",
+    "hbo.png": "hbo",
+    "paramount.png": "paramount",
+    "prime.png": "prime"
+  },
+  "fuzzyMatches": [],
+  "featured": [
+    "crunchyroll",
+    "netflix",
+    "prime",
+    "disney",
+    "hbo",
+    "apple",
+    "paramount",
+    "mubi",
+    "plex",
+    "tubi-tv",
+    "pluto-tv",
+    "youtube-premium"
+  ],
+  "entries": [
+    {
+      "file": "crunchyroll.png",
+      "providerId": "crunchyroll",
+      "providerName": "Crunchyroll",
+      "output": "assets/streaming_logos/crunchyroll.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 27096,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 140.7,
+      "whiteInk": 0.034,
+      "blackInk": 0.108,
+      "sourceBox": [
+        49,
+        26,
+        462,
+        486
+      ]
+    },
+    {
+      "file": "netflix.png",
+      "providerId": "netflix",
+      "providerName": "Netflix",
+      "output": "assets/streaming_logos/netflix.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 10810,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 88.9,
+      "whiteInk": 0.026,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        194,
+        486,
+        318
+      ]
+    },
+    {
+      "file": "amazon-prime-video.png",
+      "providerId": "prime",
+      "providerName": "Prime Video",
+      "output": "assets/streaming_logos/prime.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 17690,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 128.3,
+      "whiteInk": 0.124,
+      "blackInk": 0.257,
+      "sourceBox": [
+        26,
+        185,
+        486,
+        326
+      ]
+    },
+    {
+      "file": "disney-plus.png",
+      "providerId": "disney",
+      "providerName": "Disney+",
+      "output": "assets/streaming_logos/disney.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 22392,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 93.2,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        130,
+        486,
+        381
+      ]
+    },
+    {
+      "file": "hbo-max.png",
+      "providerId": "hbo",
+      "providerName": "HBO Max",
+      "output": "assets/streaming_logos/hbo.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 20574,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 28.7,
+      "whiteInk": 0.09,
+      "blackInk": 0.867,
+      "sourceBox": [
+        26,
+        90,
+        486,
+        422
+      ]
+    },
+    {
+      "file": "apple-tv.png",
+      "providerId": "apple",
+      "providerName": "Apple TV+",
+      "output": "assets/streaming_logos/apple.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 10499,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 13.4,
+      "whiteInk": 0.017,
+      "blackInk": 0.925,
+      "sourceBox": [
+        26,
+        174,
+        486,
+        337
+      ]
+    },
+    {
+      "file": "paramount-plus.png",
+      "providerId": "paramount",
+      "providerName": "Paramount+",
+      "output": "assets/streaming_logos/paramount.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 32255,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 105.5,
+      "whiteInk": 0.068,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        113,
+        486,
+        399
+      ]
+    },
+    {
+      "file": "acorn-tv.png",
+      "providerId": "acorn-tv",
+      "providerName": "Acorn TV",
+      "output": "assets/streaming_logos/acorn-tv.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 12393,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 73.7,
+      "whiteInk": 0.236,
+      "blackInk": 0.667,
+      "sourceBox": [
+        26,
+        216,
+        486,
+        295
+      ]
+    },
+    {
+      "file": "amazon-mx-player.png",
+      "providerId": "amazon-mx-player",
+      "providerName": "Amazon MX Player",
+      "output": "assets/streaming_logos/amazon-mx-player.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 9110,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 89.5,
+      "whiteInk": 0.07,
+      "blackInk": 0.39,
+      "sourceBox": [
+        26,
+        199,
+        486,
+        312
+      ]
+    },
+    {
+      "file": "arrow.png",
+      "providerId": "arrow",
+      "providerName": "Arrow",
+      "output": "assets/streaming_logos/arrow.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 9829,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 0.0,
+      "whiteInk": 0.0,
+      "blackInk": 1.0,
+      "sourceBox": [
+        26,
+        181,
+        486,
+        331
+      ]
+    },
+    {
+      "file": "arte.png",
+      "providerId": "arte",
+      "providerName": "ARTE",
+      "output": "assets/streaming_logos/arte.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 8691,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 116.6,
+      "whiteInk": 0.028,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        200,
+        486,
+        312
+      ]
+    },
+    {
+      "file": "artiflix.png",
+      "providerId": "artiflix",
+      "providerName": "Artiflix",
+      "output": "assets/streaming_logos/artiflix.png",
+      "lightOutput": "assets/streaming_logos/artiflix_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 12593,
+      "lightBytes": 16247,
+      "tone": "auto",
+      "luminance": 255.0,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        98,
+        486,
+        413
+      ]
+    },
+    {
+      "file": "artify.png",
+      "providerId": "artify",
+      "providerName": "Artify",
+      "output": "assets/streaming_logos/artify.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 12710,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 134.7,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        184,
+        486,
+        327
+      ]
+    },
+    {
+      "file": "bbc-iplayer.png",
+      "providerId": "bbc-iplayer",
+      "providerName": "BBC iPlayer",
+      "output": "assets/streaming_logos/bbc-iplayer.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 10459,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 72.1,
+      "whiteInk": 0.133,
+      "blackInk": 0.396,
+      "sourceBox": [
+        26,
+        218,
+        486,
+        294
+      ]
+    },
+    {
+      "file": "bfi-player.png",
+      "providerId": "bfi-player",
+      "providerName": "BFI Player",
+      "output": "assets/streaming_logos/bfi-player.png",
+      "lightOutput": "assets/streaming_logos/bfi-player_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 5894,
+      "lightBytes": 7562,
+      "tone": "auto",
+      "luminance": 255.0,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        227,
+        486,
+        284
+      ]
+    },
+    {
+      "file": "bloodstream.png",
+      "providerId": "bloodstream",
+      "providerName": "Bloodstream",
+      "output": "assets/streaming_logos/bloodstream.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 57146,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 120.9,
+      "whiteInk": 0.236,
+      "blackInk": 0.371,
+      "sourceBox": [
+        73,
+        26,
+        438,
+        486
+      ]
+    },
+    {
+      "file": "brew.png",
+      "providerId": "brew",
+      "providerName": "Brew",
+      "output": "assets/streaming_logos/brew.png",
+      "lightOutput": "assets/streaming_logos/brew_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 15546,
+      "lightBytes": 9913,
+      "tone": "auto",
+      "luminance": 156.9,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        200,
+        486,
+        311
+      ]
+    },
+    {
+      "file": "broadwayhd.png",
+      "providerId": "broadwayhd",
+      "providerName": "Broadwayhd",
+      "output": "assets/streaming_logos/broadwayhd.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 20505,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 134.9,
+      "whiteInk": 0.315,
+      "blackInk": 0.427,
+      "sourceBox": [
+        26,
+        163,
+        486,
+        348
+      ]
+    },
+    {
+      "file": "caixaforum-plus.png",
+      "providerId": "caixaforum-plus",
+      "providerName": "CaixaForum+",
+      "output": "assets/streaming_logos/caixaforum-plus.png",
+      "lightOutput": "assets/streaming_logos/caixaforum-plus_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 6517,
+      "lightBytes": 9380,
+      "tone": "auto",
+      "luminance": 251.8,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        224,
+        486,
+        288
+      ]
+    },
+    {
+      "file": "channel-4.png",
+      "providerId": "channel-4",
+      "providerName": "Channel 4",
+      "output": "assets/streaming_logos/channel-4.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 6280,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 228.5,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        85,
+        26,
+        426,
+        486
+      ]
+    },
+    {
+      "file": "channel-4-plus.png",
+      "providerId": "channel-4-plus",
+      "providerName": "Channel 4+",
+      "output": "assets/streaming_logos/channel-4-plus.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 7158,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 228.5,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        64,
+        486,
+        447
+      ]
+    },
+    {
+      "file": "channel-5.png",
+      "providerId": "channel-5",
+      "providerName": "Channel 5",
+      "output": "assets/streaming_logos/channel-5.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 8816,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 105.6,
+      "whiteInk": 0.276,
+      "blackInk": 0.714,
+      "sourceBox": [
+        26,
+        26,
+        486,
+        486
+      ]
+    },
+    {
+      "file": "cultpix.png",
+      "providerId": "cultpix",
+      "providerName": "Cultpix",
+      "output": "assets/streaming_logos/cultpix.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 7451,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 88.3,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        206,
+        486,
+        306
+      ]
+    },
+    {
+      "file": "curiosity-stream.png",
+      "providerId": "curiosity-stream",
+      "providerName": "Curiosity Stream",
+      "output": "assets/streaming_logos/curiosity-stream.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 15639,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 53.8,
+      "whiteInk": 0.074,
+      "blackInk": 0.702,
+      "sourceBox": [
+        26,
+        177,
+        486,
+        335
+      ]
+    },
+    {
+      "file": "curzon-home-cinema.png",
+      "providerId": "curzon-home-cinema",
+      "providerName": "Curzon Home Cinema",
+      "output": "assets/streaming_logos/curzon-home-cinema.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 7961,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 1.8,
+      "whiteInk": 0.0,
+      "blackInk": 1.0,
+      "sourceBox": [
+        26,
+        191,
+        486,
+        320
+      ]
+    },
+    {
+      "file": "dekkoo.png",
+      "providerId": "dekkoo",
+      "providerName": "Dekkoo",
+      "output": "assets/streaming_logos/dekkoo.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 17689,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 114.9,
+      "whiteInk": 0.0,
+      "blackInk": 0.007,
+      "sourceBox": [
+        26,
+        198,
+        486,
+        314
+      ]
+    },
+    {
+      "file": "discovery-plus.png",
+      "providerId": "discovery-plus",
+      "providerName": "Discovery+",
+      "output": "assets/streaming_logos/discovery-plus.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 15041,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 107.1,
+      "whiteInk": 0.174,
+      "blackInk": 0.346,
+      "sourceBox": [
+        26,
+        212,
+        486,
+        299
+      ]
+    },
+    {
+      "file": "docalliance-films-dafilms.png",
+      "providerId": "docalliance-films-dafilms",
+      "providerName": "Doc Alliance Films",
+      "output": "assets/streaming_logos/docalliance-films-dafilms.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 13396,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 165.8,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        137,
+        486,
+        375
+      ]
+    },
+    {
+      "file": "docsville.png",
+      "providerId": "docsville",
+      "providerName": "Docsville",
+      "output": "assets/streaming_logos/docsville.png",
+      "lightOutput": "assets/streaming_logos/docsville_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 16034,
+      "lightBytes": 17098,
+      "tone": "auto",
+      "luminance": 178.5,
+      "whiteInk": 0.24,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        207,
+        486,
+        304
+      ]
+    },
+    {
+      "file": "eventive.png",
+      "providerId": "eventive",
+      "providerName": "Eventive",
+      "output": "assets/streaming_logos/eventive.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 6710,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 0.0,
+      "whiteInk": 0.0,
+      "blackInk": 1.0,
+      "sourceBox": [
+        26,
+        210,
+        486,
+        302
+      ]
+    },
+    {
+      "file": "filmtap.png",
+      "providerId": "filmtap",
+      "providerName": "FilmTap",
+      "output": "assets/streaming_logos/filmtap.png",
+      "lightOutput": "assets/streaming_logos/filmtap_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 5615,
+      "lightBytes": 7070,
+      "tone": "auto",
+      "luminance": 222.1,
+      "whiteInk": 0.759,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        200,
+        486,
+        312
+      ]
+    },
+    {
+      "file": "filmzie.png",
+      "providerId": "filmzie",
+      "providerName": "Filmzie",
+      "output": "assets/streaming_logos/filmzie.png",
+      "lightOutput": "assets/streaming_logos/filmzie_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 5220,
+      "lightBytes": 5225,
+      "tone": "auto",
+      "luminance": 200.5,
+      "whiteInk": 0.155,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        225,
+        486,
+        286
+      ]
+    },
+    {
+      "file": "flix-premiere.png",
+      "providerId": "flix-premiere",
+      "providerName": "Flix Premiere",
+      "output": "assets/streaming_logos/flix-premiere.png",
+      "lightOutput": "assets/streaming_logos/flix-premiere_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 20125,
+      "lightBytes": 30148,
+      "tone": "auto",
+      "luminance": 255.0,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        141,
+        486,
+        371
+      ]
+    },
+    {
+      "file": "found-tv.png",
+      "providerId": "found-tv",
+      "providerName": "Found TV",
+      "output": "assets/streaming_logos/found-tv.png",
+      "lightOutput": "assets/streaming_logos/found-tv_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 14876,
+      "lightBytes": 19126,
+      "tone": "auto",
+      "luminance": 190.4,
+      "whiteInk": 0.678,
+      "blackInk": 0.321,
+      "sourceBox": [
+        26,
+        178,
+        486,
+        333
+      ]
+    },
+    {
+      "file": "guidedoc.png",
+      "providerId": "guidedoc",
+      "providerName": "GuideDoc",
+      "output": "assets/streaming_logos/guidedoc.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 12938,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 149.4,
+      "whiteInk": 0.318,
+      "blackInk": 0.188,
+      "sourceBox": [
+        26,
+        188,
+        486,
+        323
+      ]
+    },
+    {
+      "file": "hayu.png",
+      "providerId": "hayu",
+      "providerName": "Hayu",
+      "output": "assets/streaming_logos/hayu.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 9503,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 99.7,
+      "whiteInk": 0.045,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        174,
+        486,
+        338
+      ]
+    },
+    {
+      "file": "hoichoi.png",
+      "providerId": "hoichoi",
+      "providerName": "Hoichoi",
+      "output": "assets/streaming_logos/hoichoi.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 12705,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 44.3,
+      "whiteInk": 0.0,
+      "blackInk": 1.0,
+      "sourceBox": [
+        26,
+        200,
+        486,
+        312
+      ]
+    },
+    {
+      "file": "itvx.png",
+      "providerId": "itvx",
+      "providerName": "ITVX",
+      "output": "assets/streaming_logos/itvx.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 14683,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 222.7,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        179,
+        486,
+        333
+      ]
+    },
+    {
+      "file": "itvx-premium.png",
+      "providerId": "itvx-premium",
+      "providerName": "ITVX Premium",
+      "output": "assets/streaming_logos/itvx-premium.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 16975,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 209.1,
+      "whiteInk": 0.933,
+      "blackInk": 0.067,
+      "sourceBox": [
+        26,
+        148,
+        486,
+        363
+      ]
+    },
+    {
+      "file": "jolt-film.png",
+      "providerId": "jolt-film",
+      "providerName": "Jolt Film",
+      "output": "assets/streaming_logos/jolt-film.png",
+      "lightOutput": "assets/streaming_logos/jolt-film_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 3263,
+      "lightBytes": 3922,
+      "tone": "auto",
+      "luminance": 255.0,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        226,
+        486,
+        286
+      ]
+    },
+    {
+      "file": "justwatch-tv-plus.png",
+      "providerId": "justwatch-tv-plus",
+      "providerName": "JustWatch TV+",
+      "output": "assets/streaming_logos/justwatch-tv-plus.png",
+      "lightOutput": "assets/streaming_logos/justwatch-tv-plus_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 12884,
+      "lightBytes": 11623,
+      "tone": "auto",
+      "luminance": 204.5,
+      "whiteInk": 0.752,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        197,
+        486,
+        314
+      ]
+    },
+    {
+      "file": "kableone.png",
+      "providerId": "kableone",
+      "providerName": "KableOne",
+      "output": "assets/streaming_logos/kableone.png",
+      "lightOutput": "assets/streaming_logos/kableone_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 9863,
+      "lightBytes": 11134,
+      "tone": "auto",
+      "luminance": 136.0,
+      "whiteInk": 0.412,
+      "blackInk": 0.588,
+      "sourceBox": [
+        26,
+        224,
+        486,
+        288
+      ]
+    },
+    {
+      "file": "klassiki.png",
+      "providerId": "klassiki",
+      "providerName": "Klassiki",
+      "output": "assets/streaming_logos/klassiki.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 16404,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 120.4,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        194,
+        486,
+        317
+      ]
+    },
+    {
+      "file": "kocowa.png",
+      "providerId": "kocowa",
+      "providerName": "Kocowa",
+      "output": "assets/streaming_logos/kocowa.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 9282,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 17.0,
+      "whiteInk": 0.0,
+      "blackInk": 1.0,
+      "sourceBox": [
+        26,
+        218,
+        486,
+        293
+      ]
+    },
+    {
+      "file": "magellan-tv.png",
+      "providerId": "magellan-tv",
+      "providerName": "Magellan TV",
+      "output": "assets/streaming_logos/magellan-tv.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 13024,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 131.1,
+      "whiteInk": 0.247,
+      "blackInk": 0.366,
+      "sourceBox": [
+        26,
+        139,
+        486,
+        372
+      ]
+    },
+    {
+      "file": "movieme.png",
+      "providerId": "movieme",
+      "providerName": "MovieMe",
+      "output": "assets/streaming_logos/movieme.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 12741,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 123.3,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        218,
+        486,
+        294
+      ]
+    },
+    {
+      "file": "moviesaints.png",
+      "providerId": "moviesaints",
+      "providerName": "MovieSaints",
+      "output": "assets/streaming_logos/moviesaints.png",
+      "lightOutput": "assets/streaming_logos/moviesaints_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 11520,
+      "lightBytes": 13548,
+      "tone": "auto",
+      "luminance": 195.9,
+      "whiteInk": 0.531,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        224,
+        486,
+        288
+      ]
+    },
+    {
+      "file": "mubi.png",
+      "providerId": "mubi",
+      "providerName": "MUBI",
+      "output": "assets/streaming_logos/mubi.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 12417,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 33.5,
+      "whiteInk": 0.087,
+      "blackInk": 0.825,
+      "sourceBox": [
+        26,
+        186,
+        486,
+        326
+      ]
+    },
+    {
+      "file": "now-tv.png",
+      "providerId": "now-tv",
+      "providerName": "NOW",
+      "output": "assets/streaming_logos/now-tv.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 13232,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 57.5,
+      "whiteInk": 0.0,
+      "blackInk": 0.516,
+      "sourceBox": [
+        26,
+        185,
+        486,
+        327
+      ]
+    },
+    {
+      "file": "now-tv-cinema.png",
+      "providerId": "now-tv-cinema",
+      "providerName": "NOW Cinema",
+      "output": "assets/streaming_logos/now-tv-cinema.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 16276,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 58.5,
+      "whiteInk": 0.0,
+      "blackInk": 0.489,
+      "sourceBox": [
+        26,
+        152,
+        486,
+        359
+      ]
+    },
+    {
+      "file": "paramount-plus-premium.png",
+      "providerId": "paramount-plus-premium",
+      "providerName": "Paramount+ Premium",
+      "output": "assets/streaming_logos/paramount-plus-premium.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 34700,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 104.6,
+      "whiteInk": 0.063,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        79,
+        486,
+        433
+      ]
+    },
+    {
+      "file": "pijama-films.png",
+      "providerId": "pijama-films",
+      "providerName": "Pijama Films",
+      "output": "assets/streaming_logos/pijama-films.png",
+      "lightOutput": "assets/streaming_logos/pijama-films_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 9971,
+      "lightBytes": 11400,
+      "tone": "auto",
+      "luminance": 191.4,
+      "whiteInk": 0.025,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        181,
+        486,
+        330
+      ]
+    },
+    {
+      "file": "plex.png",
+      "providerId": "plex",
+      "providerName": "Plex",
+      "output": "assets/streaming_logos/plex.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 10994,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 100.5,
+      "whiteInk": 0.054,
+      "blackInk": 0.006,
+      "sourceBox": [
+        26,
+        181,
+        486,
+        330
+      ]
+    },
+    {
+      "file": "pluto-tv.png",
+      "providerId": "pluto-tv",
+      "providerName": "Pluto TV",
+      "output": "assets/streaming_logos/pluto-tv.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 15104,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 231.6,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        85,
+        486,
+        427
+      ]
+    },
+    {
+      "file": "rakuten-tv.png",
+      "providerId": "rakuten-tv",
+      "providerName": "Rakuten TV",
+      "output": "assets/streaming_logos/rakuten-tv.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 15861,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 72.7,
+      "whiteInk": 0.091,
+      "blackInk": 0.743,
+      "sourceBox": [
+        26,
+        204,
+        486,
+        308
+      ]
+    },
+    {
+      "file": "revry.png",
+      "providerId": "revry",
+      "providerName": "Revry",
+      "output": "assets/streaming_logos/revry.png",
+      "lightOutput": "assets/streaming_logos/revry_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 10506,
+      "lightBytes": 9954,
+      "tone": "auto",
+      "luminance": 221.6,
+      "whiteInk": 0.995,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        192,
+        486,
+        319
+      ]
+    },
+    {
+      "file": "runtime.png",
+      "providerId": "runtime",
+      "providerName": "Runtime",
+      "output": "assets/streaming_logos/runtime.png",
+      "lightOutput": "assets/streaming_logos/runtime_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 10196,
+      "lightBytes": 10860,
+      "tone": "auto",
+      "luminance": 215.9,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        210,
+        486,
+        302
+      ]
+    },
+    {
+      "file": "s4c-clic.png",
+      "providerId": "s4c-clic",
+      "providerName": "S4C Clic",
+      "output": "assets/streaming_logos/s4c-clic.png",
+      "lightOutput": "assets/streaming_logos/s4c-clic_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 10680,
+      "lightBytes": 11389,
+      "tone": "auto",
+      "luminance": 213.6,
+      "whiteInk": 0.492,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        197,
+        486,
+        315
+      ]
+    },
+    {
+      "file": "shahid-vip.png",
+      "providerId": "shahid-vip",
+      "providerName": "Shahid VIP",
+      "output": "assets/streaming_logos/shahid-vip.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 11295,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 104.8,
+      "whiteInk": 0.106,
+      "blackInk": 0.493,
+      "sourceBox": [
+        26,
+        204,
+        486,
+        308
+      ]
+    },
+    {
+      "file": "shudder.png",
+      "providerId": "shudder",
+      "providerName": "Shudder",
+      "output": "assets/streaming_logos/shudder.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 15059,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 70.6,
+      "whiteInk": 0.089,
+      "blackInk": 0.785,
+      "sourceBox": [
+        26,
+        218,
+        486,
+        293
+      ]
+    },
+    {
+      "file": "sky-go.png",
+      "providerId": "sky-go",
+      "providerName": "Sky Go",
+      "output": "assets/streaming_logos/sky-go.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 14034,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 40.3,
+      "whiteInk": 0.105,
+      "blackInk": 0.798,
+      "sourceBox": [
+        26,
+        185,
+        486,
+        326
+      ]
+    },
+    {
+      "file": "stupid-co.png",
+      "providerId": "stupid-co",
+      "providerName": "Stupid Co.",
+      "output": "assets/streaming_logos/stupid-co.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 18906,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 127.6,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        170,
+        486,
+        341
+      ]
+    },
+    {
+      "file": "stv-player.png",
+      "providerId": "stv-player",
+      "providerName": "STV Player",
+      "output": "assets/streaming_logos/stv-player.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 13578,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 46.7,
+      "whiteInk": 0.0,
+      "blackInk": 0.889,
+      "sourceBox": [
+        26,
+        182,
+        486,
+        329
+      ]
+    },
+    {
+      "file": "sun-nxt.png",
+      "providerId": "sun-nxt",
+      "providerName": "Sun NXT",
+      "output": "assets/streaming_logos/sun-nxt.png",
+      "lightOutput": "assets/streaming_logos/sun-nxt_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 9843,
+      "lightBytes": 9862,
+      "tone": "lightTile",
+      "luminance": 52.1,
+      "whiteInk": 0.016,
+      "blackInk": 0.979,
+      "sourceBox": [
+        26,
+        214,
+        486,
+        298
+      ]
+    },
+    {
+      "file": "takflix.png",
+      "providerId": "takflix",
+      "providerName": "Takflix",
+      "output": "assets/streaming_logos/takflix.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 14584,
+      "lightBytes": null,
+      "tone": "darkTile",
+      "luminance": 188.2,
+      "whiteInk": 0.612,
+      "blackInk": 0.201,
+      "sourceBox": [
+        26,
+        217,
+        486,
+        294
+      ]
+    },
+    {
+      "file": "true-story.png",
+      "providerId": "true-story",
+      "providerName": "True Story",
+      "output": "assets/streaming_logos/true-story.png",
+      "lightOutput": "assets/streaming_logos/true-story_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 6837,
+      "lightBytes": 6944,
+      "tone": "lightTile",
+      "luminance": 106.3,
+      "whiteInk": 0.45,
+      "blackInk": 0.55,
+      "sourceBox": [
+        26,
+        229,
+        486,
+        283
+      ]
+    },
+    {
+      "file": "tubi-tv.png",
+      "providerId": "tubi-tv",
+      "providerName": "Tubi TV",
+      "output": "assets/streaming_logos/tubi-tv.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 6545,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 48.8,
+      "whiteInk": 0.0,
+      "blackInk": 1.0,
+      "sourceBox": [
+        26,
+        188,
+        486,
+        323
+      ]
+    },
+    {
+      "file": "uktv-play.png",
+      "providerId": "uktv-play",
+      "providerName": "UKTV Play",
+      "output": "assets/streaming_logos/uktv-play.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 6581,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 137.0,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        55,
+        486,
+        457
+      ]
+    },
+    {
+      "file": "univer-video.png",
+      "providerId": "univer-video",
+      "providerName": "Univer Video",
+      "output": "assets/streaming_logos/univer-video.png",
+      "lightOutput": "assets/streaming_logos/univer-video_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 9551,
+      "lightBytes": 10831,
+      "tone": "auto",
+      "luminance": 252.6,
+      "whiteInk": 1.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        27,
+        210,
+        486,
+        302
+      ]
+    },
+    {
+      "file": "w4free.png",
+      "providerId": "w4free",
+      "providerName": "W4Free",
+      "output": "assets/streaming_logos/w4free.png",
+      "lightOutput": "assets/streaming_logos/w4free_light.png",
+      "width": 256,
+      "height": 256,
+      "bytes": 5705,
+      "lightBytes": 6411,
+      "tone": "auto",
+      "luminance": 241.2,
+      "whiteInk": 0.872,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        224,
+        486,
+        288
+      ]
+    },
+    {
+      "file": "wow-presents-plus.png",
+      "providerId": "wow-presents-plus",
+      "providerName": "WOW Presents Plus",
+      "output": "assets/streaming_logos/wow-presents-plus.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 19549,
+      "lightBytes": null,
+      "tone": "auto",
+      "luminance": 146.2,
+      "whiteInk": 0.0,
+      "blackInk": 0.0,
+      "sourceBox": [
+        26,
+        162,
+        486,
+        350
+      ]
+    },
+    {
+      "file": "youtube-free.png",
+      "providerId": "youtube-free",
+      "providerName": "YouTube Free",
+      "output": "assets/streaming_logos/youtube-free.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 14641,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 82.3,
+      "whiteInk": 0.073,
+      "blackInk": 0.446,
+      "sourceBox": [
+        26,
+        170,
+        486,
+        341
+      ]
+    },
+    {
+      "file": "youtube-premium.png",
+      "providerId": "youtube-premium",
+      "providerName": "YouTube Premium",
+      "output": "assets/streaming_logos/youtube-premium.png",
+      "lightOutput": null,
+      "width": 256,
+      "height": 256,
+      "bytes": 9829,
+      "lightBytes": null,
+      "tone": "lightTile",
+      "luminance": 50.6,
+      "whiteInk": 0.062,
+      "blackInk": 0.845,
+      "sourceBox": [
+        26,
+        208,
+        486,
+        303
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "movieTv": false,
+      "anime": true,
+      "logo": "assets/streaming_logos/crunchyroll.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/netflix.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "prime",
+      "name": "Prime Video",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/prime.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "disney",
+      "name": "Disney+",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/disney.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "jiohotstar",
+      "name": "JioHotstar",
+      "movieTv": true,
+      "anime": true,
+      "logo": null,
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "hbo",
+      "name": "HBO Max",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/hbo.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "apple",
+      "name": "Apple TV+",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/apple.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "movieTv": true,
+      "anime": true,
+      "logo": null,
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "paramount",
+      "name": "Paramount+",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/paramount.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "movieTv": true,
+      "anime": true,
+      "logo": null,
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "sonyliv",
+      "name": "SonyLIV",
+      "movieTv": true,
+      "anime": false,
+      "logo": null,
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "zee5",
+      "name": "ZEE5",
+      "movieTv": true,
+      "anime": false,
+      "logo": null,
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "acorn-tv",
+      "name": "Acorn TV",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/acorn-tv.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "amazon-mx-player",
+      "name": "Amazon MX Player",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/amazon-mx-player.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "arrow",
+      "name": "Arrow",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/arrow.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "arte",
+      "name": "ARTE",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/arte.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "artiflix",
+      "name": "Artiflix",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/artiflix.png",
+      "logoLight": "assets/streaming_logos/artiflix_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "artify",
+      "name": "Artify",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/artify.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "bbc-iplayer",
+      "name": "BBC iPlayer",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/bbc-iplayer.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "bfi-player",
+      "name": "BFI Player",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/bfi-player.png",
+      "logoLight": "assets/streaming_logos/bfi-player_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "bloodstream",
+      "name": "Bloodstream",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/bloodstream.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "brew",
+      "name": "Brew",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/brew.png",
+      "logoLight": "assets/streaming_logos/brew_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "broadwayhd",
+      "name": "Broadwayhd",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/broadwayhd.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "caixaforum-plus",
+      "name": "CaixaForum+",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/caixaforum-plus.png",
+      "logoLight": "assets/streaming_logos/caixaforum-plus_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "channel-4",
+      "name": "Channel 4",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/channel-4.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "channel-4-plus",
+      "name": "Channel 4+",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/channel-4-plus.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "channel-5",
+      "name": "Channel 5",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/channel-5.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "cultpix",
+      "name": "Cultpix",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/cultpix.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "curiosity-stream",
+      "name": "Curiosity Stream",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/curiosity-stream.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "curzon-home-cinema",
+      "name": "Curzon Home Cinema",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/curzon-home-cinema.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "dekkoo",
+      "name": "Dekkoo",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/dekkoo.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "discovery-plus",
+      "name": "Discovery+",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/discovery-plus.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "docalliance-films-dafilms",
+      "name": "Doc Alliance Films",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/docalliance-films-dafilms.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "docsville",
+      "name": "Docsville",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/docsville.png",
+      "logoLight": "assets/streaming_logos/docsville_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "eventive",
+      "name": "Eventive",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/eventive.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "filmtap",
+      "name": "FilmTap",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/filmtap.png",
+      "logoLight": "assets/streaming_logos/filmtap_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "filmzie",
+      "name": "Filmzie",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/filmzie.png",
+      "logoLight": "assets/streaming_logos/filmzie_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "flix-premiere",
+      "name": "Flix Premiere",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/flix-premiere.png",
+      "logoLight": "assets/streaming_logos/flix-premiere_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "found-tv",
+      "name": "Found TV",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/found-tv.png",
+      "logoLight": "assets/streaming_logos/found-tv_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "guidedoc",
+      "name": "GuideDoc",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/guidedoc.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "hayu",
+      "name": "Hayu",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/hayu.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "hoichoi",
+      "name": "Hoichoi",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/hoichoi.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "itvx",
+      "name": "ITVX",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/itvx.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "itvx-premium",
+      "name": "ITVX Premium",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/itvx-premium.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "jolt-film",
+      "name": "Jolt Film",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/jolt-film.png",
+      "logoLight": "assets/streaming_logos/jolt-film_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "justwatch-tv-plus",
+      "name": "JustWatch TV+",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/justwatch-tv-plus.png",
+      "logoLight": "assets/streaming_logos/justwatch-tv-plus_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "kableone",
+      "name": "KableOne",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/kableone.png",
+      "logoLight": "assets/streaming_logos/kableone_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "klassiki",
+      "name": "Klassiki",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/klassiki.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "kocowa",
+      "name": "Kocowa",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/kocowa.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "magellan-tv",
+      "name": "Magellan TV",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/magellan-tv.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "movieme",
+      "name": "MovieMe",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/movieme.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "moviesaints",
+      "name": "MovieSaints",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/moviesaints.png",
+      "logoLight": "assets/streaming_logos/moviesaints_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "mubi",
+      "name": "MUBI",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/mubi.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "now-tv",
+      "name": "NOW",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/now-tv.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "now-tv-cinema",
+      "name": "NOW Cinema",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/now-tv-cinema.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "paramount-plus-premium",
+      "name": "Paramount+ Premium",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/paramount-plus-premium.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "pijama-films",
+      "name": "Pijama Films",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/pijama-films.png",
+      "logoLight": "assets/streaming_logos/pijama-films_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/plex.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "pluto-tv",
+      "name": "Pluto TV",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/pluto-tv.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "rakuten-tv",
+      "name": "Rakuten TV",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/rakuten-tv.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "revry",
+      "name": "Revry",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/revry.png",
+      "logoLight": "assets/streaming_logos/revry_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "runtime",
+      "name": "Runtime",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/runtime.png",
+      "logoLight": "assets/streaming_logos/runtime_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "s4c-clic",
+      "name": "S4C Clic",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/s4c-clic.png",
+      "logoLight": "assets/streaming_logos/s4c-clic_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "shahid-vip",
+      "name": "Shahid VIP",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/shahid-vip.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "shudder",
+      "name": "Shudder",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/shudder.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "sky-go",
+      "name": "Sky Go",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/sky-go.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "stupid-co",
+      "name": "Stupid Co.",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/stupid-co.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "stv-player",
+      "name": "STV Player",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/stv-player.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "sun-nxt",
+      "name": "Sun NXT",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/sun-nxt.png",
+      "logoLight": "assets/streaming_logos/sun-nxt_light.png",
+      "tone": "lightTile"
+    },
+    {
+      "id": "takflix",
+      "name": "Takflix",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/takflix.png",
+      "logoLight": null,
+      "tone": "darkTile"
+    },
+    {
+      "id": "true-story",
+      "name": "True Story",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/true-story.png",
+      "logoLight": "assets/streaming_logos/true-story_light.png",
+      "tone": "lightTile"
+    },
+    {
+      "id": "tubi-tv",
+      "name": "Tubi TV",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/tubi-tv.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "uktv-play",
+      "name": "UKTV Play",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/uktv-play.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "univer-video",
+      "name": "Univer Video",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/univer-video.png",
+      "logoLight": "assets/streaming_logos/univer-video_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "w4free",
+      "name": "W4Free",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/w4free.png",
+      "logoLight": "assets/streaming_logos/w4free_light.png",
+      "tone": "auto"
+    },
+    {
+      "id": "wow-presents-plus",
+      "name": "WOW Presents Plus",
+      "movieTv": true,
+      "anime": false,
+      "logo": "assets/streaming_logos/wow-presents-plus.png",
+      "logoLight": null,
+      "tone": "auto"
+    },
+    {
+      "id": "youtube-free",
+      "name": "YouTube Free",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/youtube-free.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    },
+    {
+      "id": "youtube-premium",
+      "name": "YouTube Premium",
+      "movieTv": true,
+      "anime": true,
+      "logo": "assets/streaming_logos/youtube-premium.png",
+      "logoLight": null,
+      "tone": "lightTile"
+    }
+  ]
+}

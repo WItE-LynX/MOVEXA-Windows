@@ -1,0 +1,81 @@
+# THIRD-PARTY NOTICES
+
+**MOVEXA for Windows**
+Copyright (C) 2026 LynX (https://github.com/WItE-LynX)
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License version 3 or (at your option) any
+later version as published by the Free Software Foundation. See the LICENSE
+file for the full text.
+
+MOVEXA is a tracking and management tool only. It does not host, provide,
+distribute, or maintain streaming content, providers or extensions. Providers
+are fetched from repositories configured by the user and run unmodified.
+
+## Runtime and build components
+
+| Component | License | Source |
+| --- | --- | --- |
+| Electron | MIT | https://github.com/electron/electron |
+| Chromium | BSD-3-Clause and others | https://www.chromium.org/ |
+| Node.js | MIT and others | https://nodejs.org/ |
+| React / React DOM | MIT | https://github.com/facebook/react |
+| hls.js | Apache-2.0 | https://github.com/video-dev/hls.js |
+| lucide-react / Lucide | ISC | https://github.com/lucide-icons/lucide |
+| Zustand | MIT | https://github.com/pmndrs/zustand |
+| React Router | MIT | https://github.com/remix-run/react-router |
+| Vite | MIT | https://github.com/vitejs/vite |
+| electron-vite | MIT | https://github.com/alex8088/electron-vite |
+| electron-builder | MIT | https://github.com/electron-userland/electron-builder |
+| TypeScript | Apache-2.0 | https://github.com/microsoft/TypeScript |
+
+Each component is distributed under the license listed above; full license
+texts are available at the linked project pages. Electron and Chromium bundle
+their own third-party notices, which are included inside the packaged
+application.
+
+## Fonts
+
+- **Inter** — SIL Open Font License 1.1
+- **Noto Sans** — SIL Open Font License 1.1
+- **Nunito** — SIL Open Font License 1.1
+- **JetBrains Mono** — SIL Open Font License 1.1
+- **Unbounded** — SIL Open Font License 1.1
+
+See `src/renderer/assets/licenses/FONT_NOTICE.txt` for details.
+
+## Metadata services
+
+- **TMDB** — This product uses the TMDB API but is not endorsed or certified
+  by TMDB. https://www.themoviedb.org/
+- **AniList** — Metadata is retrieved from the public AniList GraphQL API.
+  https://anilist.co/
+
+Metadata services are optional. API tokens belong to the user, are stored only
+in the local app data folder and are never bundled with the application.
+
+## Providers and third-party sites
+
+The official provider manifest is maintained at
+https://github.com/WItE-LynX/movexa-providers. No provider code is bundled with
+MOVEXA. Providers are installed only when the user chooses to do so, after
+their SHA-256 checksum is verified.
+
+## Artwork and trademarks
+
+- **App icon, banner, brand mark, launch art and avatars**: supplied for
+  MOVEXA by the project owner (WItE-LynX / LynX) under GPL-3.0-or-later.
+- **Streaming service logos** (`src/renderer/assets/streaming/`): used only to
+  identify services in the browsing UI. All names, logos and trademarks are
+  the property of their respective owners; no affiliation, sponsorship or
+  endorsement is implied.
+- **Title artwork** (posters, backdrops, logos) is loaded at runtime from the
+  user's configured sources and metadata services. It is not distributed with
+  this application.
+
+## Licence texts
+
+- GNU GPL-3.0-or-later: `LICENSE`, `src/renderer/assets/licenses/LICENSE-GPL-3.0.txt`
+- Lucide ISC licence: `src/renderer/assets/licenses/LUCIDE_LICENSE.txt`
+- Font notice: `src/renderer/assets/licenses/FONT_NOTICE.txt`
+- MOVEXA notice (shared with the Android app): `src/renderer/assets/licenses/THIRD_PARTY_NOTICES.txt`
