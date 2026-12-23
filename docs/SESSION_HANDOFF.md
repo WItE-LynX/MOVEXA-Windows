@@ -234,7 +234,36 @@ $p = Start-Process -FilePath "D:\MOVEXA\windows\node_modules\electron\dist\elect
 
 ---
 
-## 8. Remaining manual / nice-to-have
+## 8. Roadmap — v0.2 (owner directive, 23 Dec night)
+
+Owner: *"source system same android movexa jaisa hoga json url fetch wala or seanime ka plugin or
+torent system add karenge"*.
+
+1. **Source system stays identical to Android MOVEXA** (do not replace it):
+   - JSON manifest fetched from a URL (default official `movexa-providers/index.json`), cached,
+     SHA-256 verified, JS providers run unmodified via `movexa-js` worker sandbox. No bundled providers.
+   - New engines are added **alongside** this manifest system, not instead of it.
+2. **Seanime plugin (extension) system** — planned second engine:
+   - Seanime Denshi is installed at `C:\Program Files\Seanime Denshi` (read-only reference: `resources/app.asar`).
+   - Study Seanime's extension format/manifest and API (online streaming extensions + provider
+     definitions), then add a `seanime` provider runtime adapter so Seanime-format plugins can be
+     installed from a URL/repo, verified and exposed to the same `ProviderManager` interface
+     (search/home/detail/links) so the UI and player need no special cases.
+   - Keep plugin code sandboxed (worker/vm) and never bundle third-party plugins.
+3. **Torrent system** — planned third engine:
+   - Torrent indexer search (e.g. Nyaa / similar Seanime torrent providers) → magnet/torrent selection
+     → local torrent streaming server that serves HTTP range requests which the existing
+     `PlaybackProxy` + player pipeline can consume.
+   - Requires a streaming-capable torrent engine without native build tools on this PC (evaluate
+     pure-JS/WASM options such as `webtorrent` / `torrent-stream`; note: no native modules, no ffmpeg,
+     7.8 GB RAM). Add torrent results into the same source/episode sheet as regular links.
+   - Verify legal/UX guardrails (clear labeling, user-configured indexers, nothing bundled).
+
+Sequencing: finish/verify v0.1.0 release first, then Seanime plugins, then torrents.
+
+---
+
+## 9. Remaining manual / nice-to-have
 
 - Manually test remaining player interactions on a real stream: source switch, episode switch with
   resume, lock/unlock, error UI, ended/autoplay-next, PiP/fullscreen, progress persistence, fresh

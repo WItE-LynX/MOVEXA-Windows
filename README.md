@@ -242,6 +242,18 @@ build/         icon resources
 - Tokens and config (`metadata.json`, `env/dev.json`) are never logged, committed or bundled.
 - Release builds contain no provider code, no demo provider and no TMDB token.
 
+## Roadmap
+
+- **v0.2 (planned):**
+  - **Seanime plugin support** — install Seanime-format extensions alongside the existing manifest
+    providers, verified and sandboxed, surfaced through the same source sheets and player.
+  - **Torrent streaming** — search user-configured torrent indexers and stream selected torrents
+    through the local playback proxy.
+  - The core source system stays identical to Android MOVEXA: JSON manifest URL → SHA-256 → JS
+    providers via `movexa-js`, with nothing bundled.
+- **Later:** downloads, manga / novel readers, companion sprites, trailers, Kids Mode, automatic
+  updates.
+
 ## Known limitations (v0.1.0)
 
 Deferred to a later release: downloads, manga / novel readers, companion sprites, trailers, Kids Mode
